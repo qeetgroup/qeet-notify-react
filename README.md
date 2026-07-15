@@ -127,3 +127,4 @@ version and read [CHANGELOG.md](CHANGELOG.md).
 ## License
 
 MIT — see [LICENSE](LICENSE).
+# qeet-notify-react
